@@ -1,0 +1,60 @@
+const get = id => document.getElementById(id);
+const menu = get('menu');
+function navigation(open) {
+  get('nav').classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', String(open));
+}
+menu.onclick = () => navigation(menu.getAttribute('aria-expanded') !== 'true');
+get('nav').onclick = () => navigation(false);
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') navigation(false);
+});
+
+const tabs = document.querySelectorAll('[data-slide]');
+const shot = get('shot');
+for (const tab of tabs) {
+  tab.onclick = () => {
+    for (const other of tabs) other.setAttribute('aria-pressed', String(other === tab));
+    shot.src = 'shots/' + tab.dataset.slide + '.png';
+    shot.alt = 'Kaya Panel ' + tab.textContent.trim();
+    get('caption').textContent = tab.dataset.copy;
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      shot.animate([{opacity: .55}, {opacity: 1}], {duration: 240});
+    }
+  };
+}
+const dialog = document.querySelector('dialog');
+get('expand').onclick = document.querySelector('.frame').onclick = () => {
+  get('large').src = shot.src;
+  get('large').alt = shot.alt;
+  dialog.showModal();
+};
+dialog.onclick = event => {
+  if (event.target === dialog) dialog.close();
+};
+
+const sample = document.querySelector('.sample');
+const controls = ['name', 'accent', 'theme', 'scene'];
+function refresh() {
+  get('host').textContent = get('name').value.trim() || 'Your hosting company';
+  sample.classList.toggle('light', get('theme').value === 'Light');
+  sample.style.setProperty('--accent', get('accent').value);
+  sample.style.setProperty('--scene', get('scene').value === 'Lake' ? 'url(lake.jpg)' : 'url(castle.jpg)');
+}
+for (const id of controls) get(id).oninput = refresh;
+let logo;
+get('file').onchange = () => {
+  if (logo) URL.revokeObjectURL(logo);
+  const file = get('file').files[0];
+  logo = file && ['image/png','image/jpeg','image/webp'].includes(file.type) ? URL.createObjectURL(file) : null;
+  get('mark').src = logo || 'buildkaya-logo.svg';
+};
+get('reset').onclick = () => {
+  get('name').value = get('name').defaultValue;
+  get('accent').value = get('accent').defaultValue;
+  get('theme').selectedIndex = get('scene').selectedIndex = 0;
+  get('file').value = '';
+  get('file').onchange();
+  refresh();
+};
+refresh();
