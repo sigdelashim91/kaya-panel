@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaya Panel for Pterodactyl 1.x Hosts</title>
+  <meta
+    name="description"
+    content="A standalone customer panel and Minecraft management interface that runs next to Pterodactyl 1.x at the same web address without touching its files."
+  />
+  <meta property="og:title" content="Kaya Panel for Pterodactyl 1.x hosts" />
+  <meta property="og:description" content="A customer panel that runs on your Pterodactyl address. Try the demo with made-up servers." />
+  <meta property="og:image" content="https://sigdelashim91.github.io/kaya-panel/shots/server.png" />
+  <link rel="icon" href="panel-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=JetBrains+Mono:wght@400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#top" class="brand-mark">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>Kaya Panel</span>
+      </a>
+      <nav class="nav" aria-label="Page sections">
+        <a href="#overview">Overview</a>
+        <a href="#inventory">Inventory</a>
+        <a href="#install">Install</a>
+        <a href="#minecraft">Minecraft</a>
+        <a href="#brand">Brand</a>
+        <a href="#limits">Limits</a>
+      </nav>
+      <a href="#pricing" class="btn btn-primary btn-sm">Pricing</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section-hero">
+      <div class="wrap">
+        <div class="hero-head">
+          <p class="hero-kicker">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Built for Pterodactyl 1.x hosts</span>
+          </p>
+          <h1 class="hero-title font-stage">A player-ready panel beside Pterodactyl</h1>
+          <p class="hero-lead">
+            A standalone web panel that shares your existing Pterodactyl 1.x address to give hosts a dark game-world workspace, built-in Minecraft tools, and live branding without altering Pterodactyl's own files.
+          </p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary">See price and contact</a>
+            <a href="https://sigdelashim91.github.io/kaya-panel-demo/" class="btn btn-ghost">Try the demo</a>
+          </div>
+        </div>
+
+        <figure class="shot-figure">
+          <div class="shot-frame">
+            <img src="shots/server.png" alt="Server overview page showing game artwork behind the header, console output, live CPU and memory charts, and power controls." />
+          </div>
+          <figcaption class="shot-caption">
+            Server view with game art behind the top chrome, live console and load charts on the main page, and accent colours drawn from the server's game picture.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="overview" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title font-stage">Clean dashboard and everyday server control</h2>
+          <p class="section-lead">
+            Players open their servers directly without hunting through dense admin screens. Every everyday server action stays in reach alongside dark and light modes.
+          </p>
+        </div>
+
+        <div class="split">
+          <figure class="shot-figure">
+            <div class="shot-frame">
+              <img src="shots/dashboard.png" alt="Dashboard server cards showing live server status, game artwork, and resource summary." />
+            </div>
+            <figcaption class="shot-caption">
+              Server list showing live power status dots, clear card text under each picture, and fast filtering across servers.
+            </figcaption>
+          </figure>
+
+          <div class="col">
+            <ul class="hairline-list">
+              <li>
+                <span class="row-key">Live console and load</span>
+                <span class="row-val">Real-time terminal stream, command history, power actions, and CPU, memory, and disk figures right on the server page.</span>
+              </li>
+              <li>
+                <span class="row-key">Blurred IP addresses</span>
+                <span class="row-val">IP addresses stay blurred until you hover, so they do not show by accident when you stream or share your screen.</span>
+              </li>
+              <li>
+                <span class="row-key">Files and backups</span>
+                <span class="row-val">Directory browser, inline file editor, upload picker, archive extraction, SFTP details, and backup management.</span>
+              </li>
+              <li>
+                <span class="row-key">Schedules and users</span>
+                <span class="row-val">Task schedules, MySQL databases, allocation ports, subuser permissions, startup flags, and readable server activity logs.</span>
+              </li>
+              <li>
+                <span class="row-key">Account and manage</span>
+                <span class="row-val">Account settings with working two-step verification toggle, API keys, SSH keys, and a built-in host manage area at <code>/manage</code>.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="inventory" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title font-stage">Player inventory drawn like the game</h2>
+          <p class="section-lead">
+            Inspect what an online or offline Minecraft player is carrying without booting a client or running console commands.
+          </p>
+        </div>
+
+        <div class="split split-reverse">
+          <div class="col">
+            <ul class="hairline-list">
+              <li>
+                <span class="row-key">In-game slot layout</span>
+                <span class="row-val">Displays armour slots, off-hand, main 27-slot bag, hotbar, and full ender chest inside a game-styled inventory window.</span>
+              </li>
+              <li>
+                <span class="row-key">Modern world data</span>
+                <span class="row-val">Reads both classic playerdata folders and newer Minecraft <code>players/data</code> storage.</span>
+              </li>
+              <li>
+                <span class="row-key">Player lists and controls</span>
+                <span class="row-val">View player stats alongside operator, whitelist, and ban switches, game mode, XP, and quick actions in one master-detail view.</span>
+              </li>
+            </ul>
+          </div>
+
+          <figure class="shot-figure">
+            <div class="shot-frame shot-frame-whole">
+              <img src="shots/inventory.png" alt="Players page displaying a player's main inventory, armour slots, off-hand, and ender chest drawn like Minecraft's window." />
+            </div>
+            <figcaption class="shot-caption">
+              Player inspector showing inventory, armour, off-hand, and ender chest next to operator and whitelist controls.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title font-stage">One-address install with safe fallback</h2>
+          <p class="section-lead">
+            Runs alongside Pterodactyl on the same domain, keeps Pterodactyl's files untouched, and hands traffic back automatically if stopped.
+          </p>
+        </div>
+
+        <div class="split-even">
+          <div class="col">
+            <ul class="hairline-list">
+              <li>
+                <span class="row-key">Same web address</span>
+                <span class="row-val">Players visit your normal panel URL. Panel API routes live under <code>/panel-api</code>, host management lives at <code>/manage</code>, and Pterodactyl's own admin stays intact at <code>/admin</code>.</span>
+              </li>
+              <li>
+                <span class="row-key">Pterodactyl untouched</span>
+                <span class="row-val">Servers, nodes, eggs, user accounts, and Pterodactyl's core files are never modified. Your Wings daemons keep running normally.</span>
+              </li>
+              <li>
+                <span class="row-key">Falls back when off</span>
+                <span class="row-val">If the panel process is stopped or nginx rejects a change, your domain continues serving stock Pterodactyl so customers are never locked out.</span>
+              </li>
+              <li>
+                <span class="row-key">Install, update, remove</span>
+                <span class="row-val">Updates preserve your uploaded logo, artwork, and brand config. Running <code>deploy/install.sh uninstall</code> returns the address cleanly to Pterodactyl.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <div class="code-panel">
+              <div class="code-head">
+                <span>deploy/INSTALL.md</span>
+                <span>Ubuntu or Debian with nginx</span>
+              </div>
+              <pre class="code-pre"><code>tar -xzf kaya-panel-2.0.0.tar.gz
+sudo bash kaya-panel-2.0.0/deploy/install.sh
+
+# Later, return the domain to stock Pterodactyl at any time:
+sudo bash kaya-panel-2.0.0/deploy/install.sh uninstall</code></pre>
+            </div>
+
+            <ol class="steps-list">
+              <li>
+                <span class="step-num">01</span>
+                <span>Run <code>install.sh</code> as root on the machine hosting Pterodactyl 1.x and nginx.</span>
+              </li>
+              <li>
+                <span class="step-num">02</span>
+                <span>Create a Pterodactyl Application API key with read and write access, then enter it at <code>/setup</code> using the installer code.</span>
+              </li>
+              <li>
+                <span class="step-num">03</span>
+                <span>Open your normal panel domain, sign in as usual, and configure your brand at <code>/manage/settings</code>.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="minecraft" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title font-stage">Minecraft tools built into the panel</h2>
+          <p class="section-lead">
+            No extra customer plugins required on your nodes for everyday Minecraft setup, software switching, or world management.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-item">
+            <h3 class="feature-title font-stage">Modpacks</h3>
+            <p class="feature-body">
+              Browse modpacks from Modrinth, CurseForge, and Feed the Beast, and install Modrinth or FTB packs onto your server from the version picker.
+            </p>
+          </article>
+
+          <article class="feature-item">
+            <h3 class="feature-title font-stage">Versions</h3>
+            <p class="feature-body">
+              Switch Minecraft server software, game version, and build from a clean catalog covering Paper, Purpur, Fabric, Forge, NeoForge, Velocity, and Vanilla.
+            </p>
+          </article>
+
+          <article class="feature-item">
+            <h3 class="feature-title font-stage">Worlds</h3>
+            <p class="feature-body">
+              Manage Overworld, Nether, and End folders on disk, check your active world and seed, rename or delete levels, and browse CurseForge maps when configured.
+            </p>
+          </article>
+
+          <article class="feature-item">
+            <h3 class="feature-title font-stage">Live map</h3>
+            <p class="feature-body">
+              Connect a BlueMap instance, inspect <code>level.dat</code> world rules, spawn coordinates, and seed data, and scan region chunks directly in the browser.
+            </p>
+          </article>
+        </div>
+
+        <p class="extra-note">
+          Also built in: Plugins browser, Mods manager, visual <code>server.properties</code> editor, and Bedrock/Java Crossplay setup.
+        </p>
+      </div>
+    </section>
+
+    <section id="brand" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title font-stage">Your brand, your artwork</h2>
+          <p class="section-lead">
+            Every host sets their own colours, identity, and visual backdrop from Manage panel without editing CSS or rebuilding code.
+          </p>
+        </div>
+
+        <div class="split">
+          <figure class="shot-figure">
+            <div class="shot-frame">
+              <img src="shots/brand.png" alt="Brand and settings view showing live server preview alongside colour picker, logo upload, font selector, and background mode controls." />
+            </div>
+            <figcaption class="shot-caption">
+              Brand settings with live server-page preview, contrast-safe host colours, custom typography, and backdrop controls.
+            </figcaption>
+          </figure>
+
+          <div class="col">
+            <ul class="hairline-list">
+              <li>
+                <span class="row-key">Brand colour</span>
+                <span class="row-val">Pick a preset or any custom hex colour. Buttons, lines, and switches adjust automatically for readable contrast in dark and light themes.</span>
+              </li>
+              <li>
+                <span class="row-key">Logo and host name</span>
+                <span class="row-val">Upload or link your own logo alongside your host name and tagline. Customer header links and support menus stay empty and hidden until you add yours.</span>
+              </li>
+              <li>
+                <span class="row-key">Fonts</span>
+                <span class="row-val">Choose between Plus Jakarta Sans, Inter, Nunito, Sora, Poppins, or the visitor's system UI font.</span>
+              </li>
+              <li>
+                <span class="row-key">Background mode</span>
+                <span class="row-val">Run <strong>Plain</strong> for pure neutral surfaces, <strong>My own picture</strong> for one backdrop across the panel, or <strong>Game pictures</strong> per server game.</span>
+              </li>
+              <li>
+                <span class="row-key">Defaults and notices</span>
+                <span class="row-val">Choose default dark or light mode for new visitors and post an optional announcement banner across the panel.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="limits" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title font-stage">What you need and honest limits</h2>
+          <p class="section-lead">
+            Know exactly what the server needs before installing and what this panel does not try to replace.
+          </p>
+        </div>
+
+        <div class="split-even">
+          <div class="col">
+            <h3 class="subhead font-stage">What you need</h3>
+            <ul class="plain-list">
+              <li><strong>Pterodactyl 1.x</strong> — tested on 1.15.3. Other 1.x versions have not been tested yet.</li>
+              <li><strong>Root access</strong> — needed on the panel host to run <code>deploy/install.sh</code> and register the service.</li>
+              <li><strong>nginx</strong> — sits in front on your existing address and falls back to stock Pterodactyl when needed.</li>
+              <li><strong>Ubuntu or Debian</strong> — supported host operating systems for the installer script and systemd unit.</li>
+              <li><strong>A machine backup</strong> — recommended before making any server or reverse-proxy change.</li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h3 class="subhead font-stage">Honest limits</h3>
+            <ul class="plain-list">
+              <li><strong>Customer-page add-ons do not show</strong> — third-party Blueprint extensions or Blade edits built for Pterodactyl's stock frontend stay visible only if you visit Pterodactyl directly; <code>/admin</code> remains unchanged.</li>
+              <li><strong>Pterodactyl 2.0 not supported yet</strong> — the 2.0 beta removes the nests API that the Games page relies on.</li>
+              <li><strong>Built with AI help</strong> — the code was written with AI assistance. Built with TypeScript, React, and Express.</li>
+              <li><strong>Outside pictures</strong> — Minecraft item pictures and player heads load from mc.nerothe.com and mc-heads.net. Pictures of Rust, ARK and other games load from Steam and belong to each game's maker. None of these are part of the release. The block world banners are screenshots of Mineclonia, a free game, under CC BY-SA 4.0.</li>
+              <li><strong>Not affiliated</strong> — independent software, not affiliated with or endorsed by Pterodactyl, Mojang, Microsoft, or any game studio.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title font-stage">License and contact</h2>
+          <p class="section-lead">
+            Self-hosted release with the built panel and its installer
+          </p>
+        </div>
+
+        <div class="split-even">
+          <div class="deal-card">
+            <p class="deal-label">Price</p>
+            <p class="deal-value font-stage">$49</p>
+            <p class="deal-note">
+              Built panel archive and installer script (not original source code) for one hosting company: one live panel and one test panel. Installation help is $20 extra.
+            </p>
+          </div>
+
+          <div id="contact" class="deal-card">
+            <p class="deal-label">Contact</p>
+            <p class="deal-value font-stage"><a href="mailto:sigdelashim91@gmail.com">sigdelashim91@gmail.com</a></p>
+            <p class="deal-note">
+              Reach out with server setup questions, custom compatibility checks, or licensing inquiries before you install.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Independent panel for Pterodactyl 1.x hosts. Built with AI help. Not affiliated with Pterodactyl or any game studio. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span>
+      <div class="footer-links">
+        <a href="#overview">Overview</a>
+        <a href="#install">Install</a>
+        <a href="#limits">Honest limits</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

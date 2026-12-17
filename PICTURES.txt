@@ -1,0 +1,21 @@
+PICTURE CREDITS
+
+Block world pictures (dist/client/banners/blocks-*.jpg)
+Screenshots of Mineclonia, a free game for Luanti, published by the Mineclonia project (ryvnf, cora and
+contributors) at https://content.luanti.org/packages/ryvnf/mineclonia/
+Textures based on Pixel Perfection by XSSheep and Pixel Perfection Legacy by Nova Wostra.
+License: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Changes: cropped, resized and saved as JPEG. The changed pictures are under the same license.
+These are not pictures of Minecraft.
+
+Rust, Palworld, Counter-Strike 2, ARK and Grand Theft Auto V (used for FiveM)
+These pictures load from Steam (cdn.cloudflare.steamstatic.com) when a page opens. They belong to each game's maker
+and are not part of this release. To use your own instead: Manage panel, Brand, Game pictures.
+
+Photos, shown when Steam does not answer (CC0, free for any use, https://creativecommons.org/publicdomain/zero/1.0/)
+city.jpg       Joey Kyber       https://stocksnap.io/photo/night-dark-H01L2BILXC
+coast.jpg      Sergei Gussev    https://stocksnap.io/photo/coast-cliffs-WEZI0SLBQF
+desert.jpg     Ruben Bagues     https://stocksnap.io/photo/nature-landscape-16UVXU0SUJ
+island.jpg     Joe deSousa      https://stocksnap.io/photo/tropical-island-HUKJI8AIGZ
+jungle.jpg     Hans Eiskonen    https://stocksnap.io/photo/palmtrees-jungle-AYAEFWA4FM
+mountains.jpg  Bob Richards     https://stocksnap.io/photo/misty-mountains-L9PJZEURB5
