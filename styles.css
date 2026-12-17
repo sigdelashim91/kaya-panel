@@ -143,3 +143,15 @@ h1{font-size:clamp(35px,9.5vw,49px);margin:12px 0}
 .block p{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+.license-links{display:flex;flex-wrap:wrap;gap:10px 20px;margin:18px 0 24px;font-size:15px;color:var(--ice)}
+.agreement{width:min(720px,90%);margin:48px auto;overflow-wrap:anywhere}
+.agreement h1{font-size:clamp(34px,6vw,52px)}
+.agreement h2{font-size:21px;letter-spacing:-.02em;margin:32px 0 8px}
+.agreement p{margin:0;line-height:1.75;color:#cdd2d8}
+.agreement footer{margin-top:36px;padding:24px 0}
+@media print{
+  .agreement .license-links,body:has(.agreement) header{display:none}
+  body:has(.agreement),.agreement p,.agreement .eyebrow{color:black;background:white}
+  .agreement{width:auto;margin:0;font-size:11pt}
+  .agreement section{break-inside:avoid}
+}
