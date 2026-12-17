@@ -10,23 +10,39 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') navigation(false);
 });
 
-const tabs = document.querySelectorAll('[data-slide]');
+const tabs = Array.from(document.querySelectorAll('[data-slide]'));
+let active = 0;
 const shot = get('shot');
 for (const tab of tabs) {
   tab.onclick = () => {
     for (const other of tabs) other.setAttribute('aria-pressed', String(other === tab));
+    active = tabs.indexOf(tab);
     shot.src = 'shots/' + tab.dataset.slide + '.png';
     shot.alt = 'Kaya Panel ' + tab.textContent.trim();
     get('caption').textContent = tab.dataset.copy;
+    if (dialog.open) syncLarge();
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       shot.animate([{opacity: .55}, {opacity: 1}], {duration: 240});
     }
   };
 }
 const dialog = document.querySelector('dialog');
-get('expand').onclick = document.querySelector('.frame').onclick = () => {
+function syncLarge() {
   get('large').src = shot.src;
   get('large').alt = shot.alt;
+  get('count').textContent = (active + 1) + ' / ' + tabs.length;
+}
+function step(delta) {
+  tabs[(active + delta + tabs.length) % tabs.length].click();
+}
+get('prev').onclick = () => step(-1);
+get('next').onclick = () => step(1);
+dialog.onkeydown = event => {
+  if (event.key === 'ArrowLeft') step(-1);
+  if (event.key === 'ArrowRight') step(1);
+};
+get('expand').onclick = document.querySelector('.frame').onclick = () => {
+  syncLarge();
   dialog.showModal();
 };
 dialog.onclick = event => {

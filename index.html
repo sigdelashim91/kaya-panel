@@ -4,6 +4,9 @@
 <title>Kaya Panel · Game server control for Pterodactyl 1.x</title>
 <meta name="description" content="Give players a branded server panel with live charts, file management and Minecraft tools. Explore the demo and check compatibility. $50 USD once.">
 <link rel="icon" href="panel-logo.svg"><link rel="preload" as="image" href="castle.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="styles.css"><script defer src="site.js"></script>
 </head><body id="top">
 <header><div class="wrap row"><a class="logo" href="#top"><img src="buildkaya-logo.svg" width="32" height="32" alt="">Kaya Panel</a>
@@ -11,33 +14,36 @@
 <a class="btn outline small" href="https://sigdelashim91.github.io/kaya-panel-demo/">Live demo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">☰</button></div></header>
 <main>
-<section class="hero"><div class="wrap">
-<div class="eyebrow"><svg width="19" height="20" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M10 1 19 6v8l-9 5-9-5V6zM1 6l9 5 9-5M10 11v8"/></svg>For Pterodactyl 1.x</div>
-<h1>Your servers.<br><em>Your brand.</em></h1>
-<p>Give players a live console, file manager and Minecraft tools on your existing panel address. Keep your Pterodactyl setup.</p>
-<div class="actions"><a class="btn" href="https://sigdelashim91.github.io/kaya-panel-demo/">Try the live demo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="btn outline" href="#pricing">Get Kaya · $50</a></div>
-</div></section>
-<section class="wrap tour" id="overview" aria-label="Panel tour">
-<div class="row"><div class="tabs"><button data-slide="server" aria-pressed="true" data-copy="Watch CPU, memory and disk usage as commands run. Player IPs stay blurred until you hover."><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M4 6l6 6-6 6m9 0h7"/></svg>Console</button>
-<button data-slide="dashboard" aria-pressed="false" data-copy="Search your servers and check their power status. Open a server to manage files, backups, ports, databases and schedules."><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M3 4h18v6H3zM3 14h18v6H3zM6 7h2m-2 10h2"/></svg>Servers</button>
-<button data-slide="inventory" aria-pressed="false" data-copy="Inspect armour, off-hand items, the hotbar and ender chest, even when a Minecraft player is offline."><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M3 3h18v18H3zM9 3v18m6-18v18M3 9h18M3 15h18"/></svg>Inventory</button>
-<button data-slide="modpacks" aria-pressed="false" data-copy="Install Modrinth or Feed the Beast packs. Connect your own CurseForge key to search its catalogue."><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M12 2l10 5v10l-10 5-10-5V7zM2 7l10 5 10-5M12 12v10"/></svg>Modpacks</button>
-<button data-slide="games" aria-pressed="false" data-copy="Organise game templates in the host dashboard. The demo includes 18 choices across Minecraft, survival games and other titles."><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M5 17l-1 2q-3 2-3-2l2-9q1-3 4-3h10q3 0 4 3l2 9q0 4-3 2l-3-4H7zM5 10h6M8 7v6m7-2h2m0-2h2"/></svg>Games</button>
-<button data-slide="brand" aria-pressed="false" data-copy="Set your logo, fonts, colours and artwork from the host dashboard. Preview changes before you save."><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M3 6h18M3 18h18M7 3v6m10 6v6"/></svg>Branding</button></div>
+<section class="hero"><div class="wrap stage">
+<div class="intro">
+<div class="eyebrow">Self-hosted · Pterodactyl 1.x</div>
+<h1>Game server <br>control for <br>your players.</h1>
+<p>Give players a live console, file manager and Minecraft tools under your own brand. Kaya runs alongside Pterodactyl at your existing panel address.</p>
+<div class="actions"><a class="btn" href="https://sigdelashim91.github.io/kaya-panel-demo/">Try live demo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="btn outline" href="#pricing">View pricing</a></div>
+<small class="cost">$50 USD once · Includes one live and one test panel</small>
+</div>
+<section class="tour" id="overview" aria-label="Panel tour">
+<div class="row"><div class="tabs"><button data-slide="server" aria-pressed="true" data-copy="Watch CPU, memory and disk usage as commands run. Player IPs stay blurred until you hover.">Console</button>
+<button data-slide="dashboard" aria-pressed="false" data-copy="Search your servers and check their power status. Open a server to manage files, backups, ports, databases and schedules.">Servers</button>
+<button data-slide="inventory" aria-pressed="false" data-copy="Inspect armour, off-hand items, the hotbar and ender chest, even when a Minecraft player is offline.">Inventory</button>
+<button data-slide="modpacks" aria-pressed="false" data-copy="Install Modrinth or Feed the Beast packs. Connect your own CurseForge key to search its catalogue.">Modpacks</button>
+<button data-slide="games" aria-pressed="false" data-copy="Organise game templates in the host dashboard. The demo includes 18 choices across Minecraft, survival games and other titles.">Games</button>
+<button data-slide="manage" aria-pressed="false" data-copy="Manage users, servers, nodes and locations from the host dashboard.">Manage</button></div>
 <button id="expand" aria-label="Expand screenshot"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></div>
 <button class="frame" aria-label="View larger screenshot"><img id="shot" src="shots/server.png" alt="Kaya Panel console" width="1440" height="900"></button>
 <p id="caption" aria-live="polite">Watch CPU, memory and disk usage as commands run. Player IPs stay blurred until you hover.</p>
-<dialog aria-label="Expanded panel screenshot"><form method="dialog"><button aria-label="Close screenshot">×</button></form><img alt="" id="large"></dialog>
-</section>
+<dialog aria-label="Expanded panel screenshot"><form method="dialog"><button aria-label="Close screenshot">×</button></form><img alt="" id="large"><div class="pager"><button id="prev" aria-label="Previous screenshot">←</button><span id="count" aria-live="polite">1 / 6</span><button id="next" aria-label="Next screenshot">→</button></div></dialog>
+</section></div></section>
 <section class="wrap split block" id="minecraft">
-<div><div class="eyebrow">Minecraft tools</div><h2>See what players carry.</h2><p id="inventory">Open a player’s inventory, check their gear and review their ender chest without joining the game. Works for offline players too.</p>
+<div><div class="eyebrow">Minecraft tools</div><h2>Inspect player inventories.</h2><p id="inventory">Open a player’s inventory, check their gear and review their ender chest without joining the game. Works for offline players too.</p>
+<details><summary>Files and backups</summary>Browse folders, edit server.properties and manage backups. <a href="https://sigdelashim91.github.io/kaya-panel-demo/server/a71f0300/files">Open the demo file manager ↗</a></details>
 <details><summary>Versions, mods and plugins</summary>Switch between Vanilla, Paper, Purpur, Fabric, Forge, NeoForge and Velocity. Browse plugins and mods or install packs from Modrinth and FTB.</details>
 <details><summary>Worlds, maps and crossplay</summary>Manage world folders, check seeds, connect BlueMap, edit server.properties and set up Bedrock and Java crossplay.</details></div>
 <a href="shots/inventory.png"><img class="panel" loading="lazy" src="shots/inventory.png" alt="Open the full Minecraft inventory and player controls screenshot"></a></section>
 <section class="wrap split block" id="brand">
-<div><div class="eyebrow">Brand preview</div><h2>Make it yours.</h2><p>Try your hosting name and colours on a sample server. Changes stay in this tab.</p>
+<div><div class="eyebrow">Brand preview</div><h2>Try your branding.</h2><p>Try your hosting name and colours on a sample server. Changes stay in this tab.</p>
 <label>Hosting name<input id="name" maxlength="32" value="Summit Hosting"></label>
-<div class="controls"><label>Accent<input type="color" id="accent" value="#ffcf63"></label>
+<div class="controls"><label>Accent<input type="color" id="accent" value="#e8b65b"></label>
 <label>Theme<select id="theme"><option>Dark</option><option>Light</option></select></label>
 <label>Backdrop<select id="scene"><option>Castle</option><option>Lake</option></select></label></div>
 <label>Logo<input id="file" type="file" accept="image/png,image/jpeg,image/webp"></label><button id="reset">Reset preview</button></div>
@@ -46,11 +52,11 @@
 <div class="sub"><b>Overview</b> &nbsp; Files &nbsp; Backups</div>
 <div class="stats"><span>Players<strong>14 / 40</strong></span><span>Memory<strong>4.2 GB</strong></span><span>Disk<strong>12 GB</strong></span></div></div>
 </section>
-<section class="wrap block split" id="install"><div><div class="eyebrow">Installation</div><h2>Keep your address.</h2><p>Kaya runs alongside Pterodactyl. Your existing panel files stay intact and nginx routes players back to Pterodactyl if Kaya stops.</p><a href="#limits">Check requirements ↓</a></div>
+<section class="wrap block split" id="install"><div><div class="eyebrow">Installation</div><h2>Install alongside Pterodactyl.</h2><p>Kaya runs alongside Pterodactyl. Your existing panel files stay intact and nginx routes players back to Pterodactyl if Kaya stops.</p><a href="#limits">Check requirements ↓</a></div>
 <div><ol><li>Back up your machine and run the installer as root on the panel host.</li><li>Open <code>/setup</code> with the installer code. Enter a Pterodactyl Application API key with read and write access.</li><li>Sign in as usual and set your brand at <code>/manage/settings</code>. Pterodactyl’s admin stays at <code>/admin</code>.</li></ol>
 <pre>tar -xzf kaya-panel-2.0.0.tar.gz
 sudo bash kaya-panel-2.0.0/deploy/install.sh</pre></div></section>
-<section class="wrap block split" id="pricing"><div><div class="eyebrow">Company license</div><h2>One price for your team.</h2><p>One hosting company, one live panel and one test panel. Includes the built archive and installer. Source code is excluded.</p>
+<section class="wrap block split" id="pricing"><div><div class="eyebrow">Company license</div><h2>One license per host.</h2><p>One hosting company, one live panel and one test panel. Includes the built archive and installer. Source code is excluded.</p>
 <ul><li>Player dashboard, console and server controls</li><li>Minecraft tools and inventory viewer</li><li>Custom branding and host management</li></ul></div>
 <div class="price"><strong>$50</strong> USD · One-time payment<p>Optional installation help costs $20 USD.</p>
 <a class="btn" href="mailto:sigdelashim91@gmail.com?subject=Kaya%20Panel%20license&body=I%27d%20like%20to%20buy%20a%20Kaya%20Panel%20license.%0AHosting%20company%3A%20%0APterodactyl%20version%3A%20%0AInstallation%20help%20needed%3A%20">Email to buy <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
