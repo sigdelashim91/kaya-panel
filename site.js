@@ -74,3 +74,27 @@ get('reset').onclick = () => {
   refresh();
 };
 refresh();
+const agree = get('agree'), buy = get('buy');
+if (agree && buy) {
+  const syncBuy = () => {
+    const ok = agree.checked;
+    buy.setAttribute('aria-disabled', String(!ok));
+    if (ok) {
+      buy.href = buy.dataset.href;
+      buy.removeAttribute('tabindex');
+    } else {
+      buy.removeAttribute('href');
+      buy.setAttribute('tabindex', '0');
+    }
+  };
+  const blockBuy = e => {
+    e.preventDefault();
+    agree.focus();
+    agree.reportValidity();
+  };
+  agree.onchange = syncBuy;
+  buy.onclick = e => { if (!agree.checked) blockBuy(e); };
+  buy.onkeydown = e => { if (!agree.checked && (e.key === 'Enter' || e.key === ' ')) blockBuy(e); };
+  addEventListener('pageshow', syncBuy);
+  syncBuy();
+}

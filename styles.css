@@ -144,6 +144,12 @@ h1{font-size:clamp(35px,9.5vw,49px);margin:12px 0}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
 .license-links{display:flex;flex-wrap:wrap;gap:10px 20px;margin:18px 0 24px;font-size:15px;color:var(--ice)}
+.price .license-links{margin-bottom:16px}
+.agree{display:flex;align-items:flex-start;gap:10px;max-width:34ch;margin:0 0 18px;font-size:14px;line-height:1.45;color:#d4dae1;cursor:pointer}
+.agree input{width:18px;height:18px;margin:2px 0 0;padding:0;border:0;flex:none;accent-color:var(--ice);cursor:pointer}
+.agree a{color:var(--ice)}
+.btn[aria-disabled=true]{opacity:.45;cursor:not-allowed}
+.btn[aria-disabled=true]:hover{background:#f1f5f9;color:#10151b;transform:none}
 .agreement{width:min(720px,90%);margin:48px auto;overflow-wrap:anywhere}
 .agreement h1{font-size:clamp(34px,6vw,52px)}
 .agreement h2{font-size:21px;letter-spacing:-.02em;margin:32px 0 8px}
